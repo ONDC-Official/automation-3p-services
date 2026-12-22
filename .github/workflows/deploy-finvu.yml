@@ -241,7 +241,7 @@ jobs:
           EOF
 
   deploy-release:
-    if: startsWith(github.ref_name, 'release') == true && github.ref_name != 'release-staging'
+    if: startsWith(github.ref_name, 'release') == true && github.ref_name != 'release-staging' && github.ref_name != 'release-uat'
     runs-on: ubuntu-latest
     environment:
       name: ${{ github.ref_name }}
